@@ -8,6 +8,11 @@ while and for loops (including range(...))
 Nested structures (up to 3 levels of indentation)
 Comments (# comments and ''' ''' blocks)
 
+Team Members
+    Ryan Burrow
+    Owen Venker
+    Ronald Moreland
+
 Requirements
 Java 11 or newer (needed by ANTLR)
 Python 3.x (TODO: your version, e.g. 3.12)
@@ -25,3 +30,5 @@ run below in terminal
 antlr4-parse PythonParser.g4 PythonLexer.g4 program -gui test.py
 
 A window opens with the parse tree.
+
+Documentation video link: https://youtu.be/UXy4UgJWniU
